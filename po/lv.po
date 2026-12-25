@@ -8,15 +8,17 @@ msgstr ""
 "Project-Id-Version: speech-dispatcher 0.12.0\n"
 "Report-Msgid-Bugs-To: speechd-discuss@nongnu.org\n"
 "POT-Creation-Date: 2026-05-04 03:36+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 16:11+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://hosted.weblate.org/projects/speech-"
+"dispatcher/po/lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: src/server/options.c:63
 #, c-format
@@ -24,116 +26,118 @@ msgid ""
 "%s -- Common interface for Speech Synthesis %s\n"
 "\n"
 msgstr ""
+"%s -- vienota runas sintēzes saskarne %s\n"
+"\n"
 
 #: src/server/options.c:65
 #, c-format
 msgid "Usage: "
-msgstr ""
+msgstr "Lietošana: "
 
 #: src/server/options.c:69
 #, c-format
 msgid "Options: \n"
-msgstr ""
+msgstr "Opcijas: \n"
 
 #: src/server/options.c:71
 #, c-format
 msgid "Run as a daemon\n"
-msgstr ""
+msgstr "Darboties kā dēmonam\n"
 
 #: src/server/options.c:73
 #, c-format
 msgid "Run as single application\n"
-msgstr ""
+msgstr "Darboties kā atsevišķai lietotnei\n"
 
 #: src/server/options.c:75
 #, c-format
 msgid "Start only if autospawn is not disabled\n"
-msgstr ""
+msgstr "Palaist tikai tad, ja automātiskā palaišana nav atspējota\n"
 
 #: src/server/options.c:77
 #, c-format
 msgid "Set log level (between %d and %d)\n"
-msgstr ""
+msgstr "Iestatīt žurnāla līmeni (no %d līdz %d)\n"
 
 #: src/server/options.c:79
 #, c-format
 msgid "Set path to logging\n"
-msgstr ""
+msgstr "Iestatīt žurnālu ceļu\n"
 
 #: src/server/options.c:82
 #, c-format
 msgid "Communication method to use ('%s'\n"
-msgstr ""
+msgstr "Lietojamā saziņas metode ('%s'\n"
 
 #: src/server/options.c:84
 #, c-format
 msgid "or '%s')\n"
-msgstr ""
+msgstr "vai '%s')\n"
 
 #: src/server/options.c:87
 #, c-format
 msgid "Socket path to use for '%s' method\n"
-msgstr ""
+msgstr "Metodei '%s' lietojamās ligzdas ceļš\n"
 
 #: src/server/options.c:89
 #, c-format
 msgid "(filesystem path or '%s')\n"
-msgstr ""
+msgstr "(datņu sistēmas ceļš vai '%s')\n"
 
 #: src/server/options.c:91
 #, c-format
 msgid "Specify a port number for '%s' method\n"
-msgstr ""
+msgstr "Norādīt metodes '%s' porta numuru\n"
 
 #: src/server/options.c:93
 #, c-format
 msgid "Set time in seconds for the server to wait before it\n"
-msgstr ""
+msgstr "Iestatīt, cik sekundes serveris gaida, pirms\n"
 
 #: src/server/options.c:95
 #, c-format
 msgid "shuts down, if it has no clients connected. Setting to\n"
-msgstr ""
+msgstr "beidz darbu, ja nav savienotu klientu. Vērtība\n"
 
 #: src/server/options.c:97
 #, c-format
 msgid "0 disables such shutdown\n"
-msgstr ""
+msgstr "0 šādu darba beigšanu atspējo\n"
 
 #: src/server/options.c:99
 #, c-format
 msgid "Set path to pid file\n"
-msgstr ""
+msgstr "Iestatīt pid datnes ceļu\n"
 
 #: src/server/options.c:101
 #, c-format
 msgid "Set path to configuration\n"
-msgstr ""
+msgstr "Iestatīt konfigurācijas ceļu\n"
 
 #: src/server/options.c:103
 #, c-format
 msgid "Set path to modules\n"
-msgstr ""
+msgstr "Iestatīt moduļu ceļu\n"
 
 #: src/server/options.c:105
 #, c-format
 msgid "Report version of this program\n"
-msgstr ""
+msgstr "Parādīt šīs programmas versiju\n"
 
 #: src/server/options.c:107
 #, c-format
 msgid "Output debugging information into $TMPDIR/%s\n"
-msgstr ""
+msgstr "Izvadīt atkļūdošanas informāciju $TMPDIR/%s,\n"
 
 #: src/server/options.c:110
 #, c-format
 msgid "if TMPDIR is exported, otherwise to /tmp/%s\n"
-msgstr ""
+msgstr "ja TMPDIR ir eksportēts, citādi /tmp/%s\n"
 
 #: src/server/options.c:113 src/clients/say/options.c:172
 #, c-format
 msgid "Print this info\n"
-msgstr ""
+msgstr "Parādīt šo informāciju\n"
 
 #: src/server/options.c:115 src/clients/say/options.c:175
 #, c-format
@@ -141,6 +145,8 @@ msgid ""
 "Please report bugs to %s\n"
 "\n"
 msgstr ""
+"Ziņojiet par kļūdām uz %s\n"
+"\n"
 
 #: src/server/options.c:121 src/clients/say/options.c:182
 #: src/api/python/speechd_config/config.py:174
@@ -153,6 +159,12 @@ msgid ""
 "any later version. Please see COPYING for more details.\n"
 "\n"
 msgstr ""
+"Copyright (C) %d-%d Brailcom, o.p.s.\n"
+"Šī ir brīvā programmatūra; jūs varat to izplatīt un/vai pārveidot\n"
+"saskaņā ar GNU Vispārējās publiskās licences (GPL) nosacījumiem, ko\n"
+"publicējis Free Software Foundation; licences 2. vai (pēc jūsu izvēles)\n"
+"jebkuru jaunāku versiju. Sīkāku informāciju skatiet datnē COPYING.\n"
+"\n"
 
 #: src/clients/say/options.c:67
 #, c-format
@@ -160,6 +172,8 @@ msgid ""
 "send text-to-speech output request to speech-dispatcher\n"
 "\n"
 msgstr ""
+"nosūta speech-dispatcher teksta izrunāšanas pieprasījumu\n"
+"\n"
 
 #: src/clients/say/options.c:68
 #, c-format
@@ -167,6 +181,8 @@ msgid ""
 "note that unless -w is given, %s does not wait for speech completion\n"
 "\n"
 msgstr ""
+"ņemiet vērā: ja nav norādīts -w, %s negaida runas beigas\n"
+"\n"
 
 #: src/clients/say/options.c:69
 #, c-format
@@ -174,97 +190,99 @@ msgid ""
 "Usage: %s [options] \"some text\"\n"
 "\n"
 msgstr ""
+"Lietošana: %s [opcijas] \"kāds teksts\"\n"
+"\n"
 
 #: src/clients/say/options.c:71
 #, c-format
 msgid "Options:\n"
-msgstr ""
+msgstr "Opcijas:\n"
 
 #: src/clients/say/options.c:73
 #, c-format
 msgid "Set the rate of the speech\n"
-msgstr ""
+msgstr "Iestatīt runas ātrumu\n"
 
 #: src/clients/say/options.c:75 src/clients/say/options.c:80
 #: src/clients/say/options.c:85 src/clients/say/options.c:90
 #, c-format
 msgid "(between %+d and %+d, default: %d)\n"
-msgstr ""
+msgstr "(no %+d līdz %+d, noklusējums: %d)\n"
 
 #: src/clients/say/options.c:78
 #, c-format
 msgid "Set the pitch of the speech\n"
-msgstr ""
+msgstr "Iestatīt balss augstumu\n"
 
 #: src/clients/say/options.c:83
 #, c-format
 msgid "Set the pitch range of the speech\n"
-msgstr ""
+msgstr "Iestatīt balss augstuma diapazonu\n"
 
 #: src/clients/say/options.c:88
 #, c-format
 msgid "Set the volume (intensity) of the speech\n"
-msgstr ""
+msgstr "Iestatīt runas skaļumu (intensitāti)\n"
 
 #: src/clients/say/options.c:93
 #, c-format
 msgid "Set the output module\n"
-msgstr ""
+msgstr "Iestatīt izvades moduli\n"
 
 #: src/clients/say/options.c:96
 #, c-format
 msgid "Get the list of output modules\n"
-msgstr ""
+msgstr "Parādīt izvades moduļu sarakstu\n"
 
 #: src/clients/say/options.c:99
 #, c-format
 msgid "Play the sound icon\n"
-msgstr ""
+msgstr "Atskaņot skaņas ikonu\n"
 
 #: src/clients/say/options.c:102
 #, c-format
 msgid "Set the language (ISO code)\n"
-msgstr ""
+msgstr "Iestatīt valodu (ISO kods)\n"
 
 #: src/clients/say/options.c:105
 #, c-format
 msgid "Set the preferred voice type\n"
-msgstr ""
+msgstr "Iestatīt vēlamo balss veidu\n"
 
 #: src/clients/say/options.c:110
 #, c-format
 msgid "Get the list of synthesis voices\n"
-msgstr ""
+msgstr "Parādīt sintēzes balsu sarakstu\n"
 
 #: src/clients/say/options.c:113
 #, c-format
 msgid "Set the synthesis voice\n"
-msgstr ""
+msgstr "Iestatīt sintēzes balsi\n"
 
 #: src/clients/say/options.c:116
 #, c-format
 msgid "Speak the character\n"
-msgstr ""
+msgstr "Izrunāt rakstzīmi\n"
 
 #: src/clients/say/options.c:119
 #, c-format
 msgid "Speak the key\n"
-msgstr ""
+msgstr "Izrunāt taustiņu\n"
 
 #: src/clients/say/options.c:122
 #, c-format
 msgid "Set the punctuation mode\n"
-msgstr ""
+msgstr "Iestatīt pieturzīmju režīmu\n"
 
 #: src/clients/say/options.c:126
 #, c-format
 msgid "Spell the message\n"
-msgstr ""
+msgstr "Izrunāt ziņojumu pa burtiem\n"
 
 #: src/clients/say/options.c:129
 #, c-format
 msgid "Set SSML mode on (default: off)\n"
-msgstr ""
+msgstr "Ieslēgt SSML režīmu (noklusējums: izslēgts)\n"
 
 #: src/clients/say/options.c:133
 #, c-format
@@ -272,16 +290,18 @@ msgid ""
 "Read text to be spoken on stdin, write it on stdout unchanged, and the\n"
 "%1$scorresponding speech through Speech Dispatcher.\n"
 msgstr ""
+"Lasīt izrunājamo tekstu no stdin, izvadīt to nemainītu stdout\n"
+"%1$sun atbilstošo runu — caur Speech Dispatcher.\n"
 
 #: src/clients/say/options.c:137
 #, c-format
 msgid "Set priority of the message "
-msgstr ""
+msgstr "Iestatīt ziņojuma prioritāti "
 
 #: src/clients/say/options.c:141
 #, c-format
 msgid "default: %s)\n"
-msgstr ""
+msgstr "noklusējums: %s)\n"
 
 #: src/clients/say/options.c:144
 #, c-format
@@ -289,11 +309,13 @@ msgid ""
 "Set the application name used to establish\n"
 "%1$sthe connection to specified string value\n"
 msgstr ""
+"Iestatīt savienojuma izveidei lietoto lietotnes\n"
+"%1$snosaukumu uz norādīto virknes vērtību\n"
 
 #: src/clients/say/options.c:148 src/clients/say/options.c:155
 #, c-format
 msgid "(default: %s)\n"
-msgstr ""
+msgstr "(noklusējums: %s)\n"
 
 #: src/clients/say/options.c:151
 #, c-format
@@ -301,49 +323,51 @@ msgid ""
 "Set the connection name used to establish\n"
 "%1$sthe connection to specified string value\n"
 msgstr ""
+"Iestatīt savienojuma izveidei lietoto savienojuma\n"
+"%1$snosaukumu uz norādīto virknes vērtību\n"
 
 #: src/clients/say/options.c:159
 #, c-format
 msgid "Wait till the message is spoken or discarded\n"
-msgstr ""
+msgstr "Gaidīt, līdz ziņojums ir izrunāts vai atmests\n"
 
 #: src/clients/say/options.c:162
 #, c-format
 msgid "Stop speaking the message being spoken\n"
-msgstr ""
+msgstr "Pārtraukt pašlaik izrunāto ziņojumu\n"
 
 #: src/clients/say/options.c:165
 #, c-format
 msgid "Cancel all messages\n"
-msgstr ""
+msgstr "Atcelt visus ziņojumus\n"
 
 #: src/clients/say/options.c:169
 #, c-format
 msgid "Print version and copyright info\n"
-msgstr ""
+msgstr "Parādīt versijas un autortiesību informāciju\n"
 
 #: src/clients/say/options.c:194
 #, c-format
 msgid "Syntax error or bad parameter!\n"
-msgstr ""
+msgstr "Sintakses kļūda vai nepareizs parametrs!\n"
 
 #: src/clients/say/options.c:205
 #, c-format
 msgid "Missing argument!\n"
-msgstr ""
+msgstr "Trūkst argumenta!\n"
 
 #: src/clients/say/options.c:306
 #, c-format
 msgid "Unrecognized option\n"
-msgstr ""
+msgstr "Neatpazīta opcija\n"
 
 #: src/api/python/speechd_config/speechd.desktop.in:20
 msgid "Speech Dispatcher"
-msgstr ""
+msgstr "Speech Dispatcher"
 
 #: src/api/python/speechd_config/speechd.desktop.in:21
 msgid "Interface to Text to Speech services"
-msgstr ""
+msgstr "Saskarne teksta izrunāšanas pakalpojumiem"
 
 #: src/api/python/speechd_config/config.py:103
 #, python-format
@@ -351,77 +375,81 @@ msgid ""
 "The value you have chosen is not among the suggested values.\n"
 "You have chosen '%s'."
 msgstr ""
+"Izvēlētā vērtība nav starp ieteiktajām vērtībām.\n"
+"Jūs izvēlējāties '%s'."
 
 #: src/api/python/speechd_config/config.py:105
 msgid "The suggested values are "
-msgstr ""
+msgstr "Ieteiktās vērtības ir "
 
 #: src/api/python/speechd_config/config.py:106
 msgid "Do you want to correct your answer?"
-msgstr ""
+msgstr "Vai vēlaties labot atbildi?"
 
 #: src/api/python/speechd_config/config.py:118
 #, python-format
 msgid "You have chosen '%s'. Please choose one of %s"
-msgstr ""
+msgstr "Jūs izvēlējāties '%s'. Izvēlieties vienu no %s"
 
 #: src/api/python/speechd_config/config.py:125
 msgid ""
 "A simple tool for basic configuration of Speech Dispatcher and problem "
 "diagnostics"
 msgstr ""
+"Vienkāršs rīks Speech Dispatcher pamata konfigurēšanai un problēmu "
+"diagnostikai"
 
 #: src/api/python/speechd_config/config.py:128
 msgid "Create Speech Dispatcher configuration for the given user"
-msgstr ""
+msgstr "Izveidot Speech Dispatcher konfigurāciju norādītajam lietotājam"
 
 #: src/api/python/speechd_config/config.py:131
 msgid "Configure basic settings in user configuration"
-msgstr ""
+msgstr "Konfigurēt pamata iestatījumus lietotāja konfigurācijā"
 
 #: src/api/python/speechd_config/config.py:134
 msgid "Configure basic settings in system-wide configuration"
-msgstr ""
+msgstr "Konfigurēt pamata iestatījumus sistēmas mēroga konfigurācijā"
 
 #: src/api/python/speechd_config/config.py:137
 msgid "Diagnose problems with the current setup"
-msgstr ""
+msgstr "Diagnosticēt pašreizējās konfigurācijas problēmas"
 
 #: src/api/python/speechd_config/config.py:140
 msgid "Test connection to Speech Dispatcher using spd-say"
-msgstr ""
+msgstr "Pārbaudīt savienojumu ar Speech Dispatcher, izmantojot spd-say"
 
 #: src/api/python/speechd_config/config.py:143
 msgid "Test whether Festival works as a server"
-msgstr ""
+msgstr "Pārbaudīt, vai Festival darbojas kā serveris"
 
 #: src/api/python/speechd_config/config.py:145
 msgid "Test whether Espeak works as a standalone binary"
-msgstr ""
+msgstr "Pārbaudīt, vai Espeak darbojas kā atsevišķa binārā datne"
 
 #: src/api/python/speechd_config/config.py:147
 msgid "Test ALSA audio output"
-msgstr ""
+msgstr "Pārbaudīt ALSA audio izvadi"
 
 #: src/api/python/speechd_config/config.py:149
 msgid "Test Pulse Audio output"
-msgstr ""
+msgstr "Pārbaudīt Pulse Audio izvadi"
 
 #: src/api/python/speechd_config/config.py:152
 msgid "Use espeak to synthesize messages"
-msgstr ""
+msgstr "Lietot espeak ziņojumu sintezēšanai"
 
 #: src/api/python/speechd_config/config.py:155
 msgid "Do not ask any questions, always use default values"
-msgstr ""
+msgstr "Neuzdot jautājumus, vienmēr lietot noklusējuma vērtības"
 
 #: src/api/python/speechd_config/config.py:158
 msgid "Debug a problem and generate a report"
-msgstr ""
+msgstr "Atkļūdot problēmu un izveidot ziņojumu"
 
 #: src/api/python/speechd_config/config.py:161
 msgid "Print version and copyright info"
-msgstr ""
+msgstr "Parādīt versijas un autortiesību informāciju"
 
 #: src/api/python/speechd_config/config.py:203
 #, python-format
@@ -429,6 +457,8 @@ msgid ""
 "ERROR: It was not possible to connect to Festival on the\n"
 "given host and port. Connection failed with error %d : %s ."
 msgstr ""
+"KĻŪDA: neizdevās savienoties ar Festival norādītajā\n"
+"serverī un portā. Savienojums neizdevās ar kļūdu %d : %s ."
 
 #: src/api/python/speechd_config/config.py:205
 #, python-format
@@ -439,10 +469,15 @@ msgid ""
 "Try /etc/init.d/festival start or run 'festival --server' from the command "
 "line."
 msgstr ""
+"Padoms: visticamāk, jūsu Festival serveris pašlaik nedarbojas\n"
+"vai nav noklusējuma portā %d.\n"
+"\n"
+"Mēģiniet /etc/init.d/festival start vai komandrindā izpildiet 'festival --"
+"server'."
 
 #: src/api/python/speechd_config/config.py:221
 msgid "Festival contains freebsoft-utils."
-msgstr ""
+msgstr "Festival satur freebsoft-utils."
 
 #: src/api/python/speechd_config/config.py:224
 msgid ""
@@ -451,6 +486,10 @@ msgid ""
 "utils\n"
 "to be able to use Festival with Speech Dispatcher."
 msgstr ""
+"KĻŪDA: jūsu Festival serveris darbojas, bet šķiet, ka tas\n"
+"neielādē festival-freebsoft-utils. Lai lietotu Festival ar Speech "
+"Dispatcher,\n"
+"jāinstalē festival-freebsoft-utils."
 
 #: src/api/python/speechd_config/config.py:235
 msgid ""
@@ -459,6 +498,11 @@ msgid ""
 "Python applications like Orca will be able to use it.\n"
 "Search for package like python-speechd, download and install it."
 msgstr ""
+"Python nevar atrast Speech Dispatcher bibliotēku.\n"
+"Vai tā ir instalēta? Speech Dispatcher darbosies arī bez tās, bet\n"
+"Python lietotnes, piemēram, Orca, to nevarēs lietot.\n"
+"Sameklējiet pakotni, piemēram, python-speechd, lejupielādējiet un "
+"instalējiet to."
 
 #: src/api/python/speechd_config/config.py:257
 #, python-format
@@ -466,11 +510,13 @@ msgid ""
 "%s selected, but %s not installed. This might be a false\n"
 "warning, but most likely sound is not working."
 msgstr ""
+"Izvēlēts %s, bet %s nav instalēts. Tas var būt nepamatots\n"
+"brīdinājums, bet, visticamāk, skaņa nedarbojas."
 
 #: src/api/python/speechd_config/config.py:259
 #, python-format
 msgid "Are you sure that %s audio is working?"
-msgstr ""
+msgstr "Vai tiešām %s audio darbojas?"
 
 #: src/api/python/speechd_config/config.py:264
 #, python-format
@@ -478,16 +524,20 @@ msgid ""
 "Can't play audio via\n"
 "     %s"
 msgstr ""
+"Nevar atskaņot audio, izmantojot\n"
+"     %s"
 
 #: src/api/python/speechd_config/config.py:265
 msgid ""
 "Your audio doesn't seem to work, please fix audio first or choose\n"
 "a different method."
 msgstr ""
+"Šķiet, ka jūsu audio nedarbojas; vispirms salabojiet audio vai izvēlieties\n"
+"citu metodi."
 
 #: src/api/python/speechd_config/config.py:270
 msgid "Did you hear the sound?"
-msgstr ""
+msgstr "Vai dzirdējāt skaņu?"
 
 #: src/api/python/speechd_config/config.py:273
 msgid ""
@@ -498,71 +548,80 @@ msgid ""
 "different\n"
 "audio output method in configuration."
 msgstr ""
+"Izpētiet skaņas atskaņošanas utilītas izvadi augstāk.\n"
+"Ja viss šķiet pareizi, vai audio ir pietiekami skaļš un\n"
+"mikserī nav apklusināts? Vispirms salabojiet audio sistēmu vai konfigurācijā "
+"izvēlieties\n"
+"citu audio izvades metodi."
 
 #: src/api/python/speechd_config/config.py:279
 #, python-format
 msgid "Audio output '%s' works"
-msgstr ""
+msgstr "Audio izvade '%s' darbojas"
 
 #: src/api/python/speechd_config/config.py:285
 msgid "Testing Speech Dispatcher using spd_say"
-msgstr ""
+msgstr "Pārbauda Speech Dispatcher, izmantojot spd_say"
 
 #: src/api/python/speechd_config/config.py:289
 msgid ""
 "Can't execute the spd-say binary,\n"
 "it is very likely that Speech Dispatcher is not installed."
 msgstr ""
+"Nevar izpildīt bināro datni spd-say;\n"
+"visticamāk, Speech Dispatcher nav instalēts."
 
 #: src/api/python/speechd_config/config.py:292
 msgid "Did you hear the message about Speech Dispatcher working?"
-msgstr ""
+msgstr "Vai dzirdējāt ziņojumu, ka Speech Dispatcher darbojas?"
 
 #: src/api/python/speechd_config/config.py:294
 msgid "Speech Dispatcher is installed and working!"
-msgstr ""
+msgstr "Speech Dispatcher ir instalēts un darbojas!"
 
 #: src/api/python/speechd_config/config.py:297
 msgid "Speech Dispatcher is installed but there is some problem"
-msgstr ""
+msgstr "Speech Dispatcher ir instalēts, bet ir kāda problēma"
 
 #: src/api/python/speechd_config/config.py:302
 msgid "Testing whether Festival works as a server"
-msgstr ""
+msgstr "Pārbauda, vai Festival darbojas kā serveris"
 
 #: src/api/python/speechd_config/config.py:306
 msgid "Festival server is not working."
-msgstr ""
+msgstr "Festival serveris nedarbojas."
 
 #: src/api/python/speechd_config/config.py:309
 msgid "Festival server seems to work correctly"
-msgstr ""
+msgstr "Šķiet, ka Festival serveris darbojas pareizi"
 
 #: src/api/python/speechd_config/config.py:315
 msgid "Testing whether Espeak works"
-msgstr ""
+msgstr "Pārbauda, vai Espeak darbojas"
 
 #: src/api/python/speechd_config/config.py:317
 msgid "Espeak is installed"
-msgstr ""
+msgstr "Espeak ir instalēts"
 
 #: src/api/python/speechd_config/config.py:320
 msgid ""
 "Can't execute the espeak binary, it is likely that espeak\n"
 "is not installed."
 msgstr ""
+"Nevar izpildīt bināro datni espeak; iespējams, espeak\n"
+"nav instalēts."
 
 #: src/api/python/speechd_config/config.py:326
 msgid "Testing ALSA sound output"
-msgstr ""
+msgstr "Pārbauda ALSA skaņas izvadi"
 
 #: src/api/python/speechd_config/config.py:331
 msgid "Testing PULSE sound output"
-msgstr ""
+msgstr "Pārbauda PULSE skaņas izvadi"
 
 #: src/api/python/speechd_config/config.py:344
 msgid "Speech Dispatcher works. Do you want to skip other tests?"
-msgstr ""
+msgstr "Speech Dispatcher darbojas. Vai izlaist pārējās pārbaudes?"
 
 #: src/api/python/speechd_config/config.py:354
 msgid ""
@@ -571,16 +630,21 @@ msgid ""
 "do you want to proceed with other tests? (They can help to determine\n"
 "what is wrong)"
 msgstr ""
+"\n"
+"Speech Dispatcher nedarbojas vai ar to nevar savienoties (skatiet augstāk).\n"
+"Vai turpināt ar citām pārbaudēm? (Tās var palīdzēt noteikt,\n"
+"kas nav kārtībā)"
 
 #: src/api/python/speechd_config/config.py:365
 #, python-format
 msgid "Do you want to test the %s now?"
-msgstr ""
+msgstr "Vai pārbaudīt %s tagad?"
 
 #: src/api/python/speechd_config/config.py:386
 msgid ""
 "Testing whether Python Speech Dispatcher library is in path and importable"
 msgstr ""
+"Pārbauda, vai Python Speech Dispatcher bibliotēka ir ceļā un to var importēt"
 
 #: src/api/python/speechd_config/config.py:397
 msgid ""
@@ -588,54 +652,63 @@ msgid ""
 "\n"
 "Diagnostics results:"
 msgstr ""
+"\n"
+"\n"
+"Diagnostikas rezultāti:"
 
 #: src/api/python/speechd_config/config.py:402
 msgid "Speech Dispatcher is working"
-msgstr ""
+msgstr "Speech Dispatcher darbojas"
 
 #: src/api/python/speechd_config/config.py:404
 msgid "Speech Dispatcher not working through spd-say"
-msgstr ""
+msgstr "Speech Dispatcher nedarbojas, izmantojot spd-say"
 
 #: src/api/python/speechd_config/config.py:406
 #, python-format
 msgid "Synthesizers that were tested and seem to work: %s"
-msgstr ""
+msgstr "Pārbaudītie sintezatori, kas, šķiet, darbojas: %s"
 
 #: src/api/python/speechd_config/config.py:409
 #, python-format
 msgid "Audio systems that were tested and seem to work: %s"
-msgstr ""
+msgstr "Pārbaudītās audio sistēmas, kas, šķiet, darbojas: %s"
 
 #: src/api/python/speechd_config/config.py:413
 msgid "Python Speech Dispatcher module is importable"
-msgstr ""
+msgstr "Python moduli Speech Dispatcher var importēt"
 
 #: src/api/python/speechd_config/config.py:415
 msgid ""
 "Python Speech Dispatcher module not importable.\n"
 "Either not installed or not in path."
 msgstr ""
+"Python moduli Speech Dispatcher nevar importēt.\n"
+"Tas nav instalēts vai nav ceļā."
 
 #: src/api/python/speechd_config/config.py:417
 msgid "End of diagnostics results"
-msgstr ""
+msgstr "Diagnostikas rezultātu beigas"
 
 #: src/api/python/speechd_config/config.py:439
 msgid "Starting collecting debugging output, configuration and logfiles"
-msgstr ""
+msgstr "Sāk vākt atkļūdošanas izvadi, konfigurāciju un žurnāldatnes"
 
 #: src/api/python/speechd_config/config.py:442
 msgid ""
 "\n"
 "Do you want to debug 'system' or  'user' Speech Dispatcher?"
 msgstr ""
+"\n"
+"Vai atkļūdot lietotāja ('user') vai sistēmas ('system') Speech Dispatcher?"
 
 #: src/api/python/speechd_config/config.py:447
 msgid ""
 "It is necessary to kill the currently running Speech Dispatcher\n"
 "processes. Do you want to do it now?"
 msgstr ""
+"Jānobeidz pašlaik darbojošies Speech Dispatcher\n"
+"procesi. Vai darīt to tagad?"
 
 #: src/api/python/speechd_config/config.py:454
 msgid ""
@@ -643,59 +716,64 @@ msgid ""
 "You decided not to kill running Speech Dispatcher processes.\n"
 "Please make sure your Speech Dispatcher is not running now."
 msgstr ""
+"\n"
+"Jūs nolēmāt nenobeigt darbojošos Speech Dispatcher procesus.\n"
+"Pārliecinieties, vai Speech Dispatcher pašlaik nedarbojas."
 
 #: src/api/python/speechd_config/config.py:457
 msgid "Is your Speech Dispatcher not running now?"
-msgstr ""
+msgstr "Vai Speech Dispatcher pašlaik nedarbojas?"
 
 #: src/api/python/speechd_config/config.py:459
 msgid "Can't continue, please stop your Speech Dispatcher and try again"
-msgstr ""
+msgstr "Nevar turpināt; apturiet Speech Dispatcher un mēģiniet vēlreiz"
 
 #: src/api/python/speechd_config/config.py:475
 msgid "Speech Dispatcher will be started now in debugging mode"
-msgstr ""
+msgstr "Speech Dispatcher tagad tiks palaists atkļūdošanas režīmā"
 
 #: src/api/python/speechd_config/config.py:479
 #: src/api/python/speechd_config/config.py:625
 #: src/api/python/speechd_config/config.py:716
 msgid "Warning: You must be root or under sudo to do this."
-msgstr ""
+msgstr "Brīdinājums: lai to darītu, jābūt root vai jālieto sudo."
 
 #: src/api/python/speechd_config/config.py:480
 msgid ""
 "\n"
 "Please start your system Speech Dispatcher now with parameter '-D'"
 msgstr ""
+"\n"
+"Tagad palaidiet sistēmas Speech Dispatcher ar parametru '-D'"
 
 #: src/api/python/speechd_config/config.py:482
 msgid "Is your Speech Dispatcher running now?"
-msgstr ""
+msgstr "Vai Speech Dispatcher pašlaik darbojas?"
 
 #: src/api/python/speechd_config/config.py:486
 #: src/api/python/speechd_config/config.py:734
 msgid "Can't continue"
-msgstr ""
+msgstr "Nevar turpināt"
 
 #: src/api/python/speechd_config/config.py:491
 msgid "Speech Dispatcher failed to start, continuing anyway?"
-msgstr ""
+msgstr "Neizdevās palaist Speech Dispatcher; vai tomēr turpināt?"
 
 #: src/api/python/speechd_config/config.py:494
 msgid "Trying to speak some messages"
-msgstr ""
+msgstr "Mēģina izrunāt dažus ziņojumus"
 
 #: src/api/python/speechd_config/config.py:500
 msgid "Can't test Speech Dispatcher connection, can't connect"
-msgstr ""
+msgstr "Nevar pārbaudīt Speech Dispatcher savienojumu, jo neizdodas savienoties"
 
 #: src/api/python/speechd_config/config.py:502
 msgid "Please wait (about 5 seconds)"
-msgstr ""
+msgstr "Uzgaidiet (apmēram 5 sekundes)"
 
 #: src/api/python/speechd_config/config.py:505
 msgid "Collecting debugging output and your configuration information"
-msgstr ""
+msgstr "Vāc atkļūdošanas izvadi un jūsu konfigurācijas informāciju"
 
 #: src/api/python/speechd_config/config.py:515
 #, python-format
@@ -705,57 +783,71 @@ msgid ""
 "a short description of what you did. We will get in touch with you soon\n"
 "and suggest a solution."
 msgstr ""
+"\n"
+"Nosūtiet %s uz speechd-discuss@nongnu.org un\n"
+"īsi aprakstiet, ko darījāt. Mēs drīz ar jums sazināsimies\n"
+"un ieteiksim risinājumu."
 
 #: src/api/python/speechd_config/config.py:588
 msgid ""
 "User configuration already exists.\n"
 "Do you want to rewrite it with a new one?"
 msgstr ""
+"Lietotāja konfigurācija jau pastāv.\n"
+"Vai aizstāt to ar jaunu?"
 
 #: src/api/python/speechd_config/config.py:591
 msgid "Keeping configuration intact and continuing with settings."
-msgstr ""
+msgstr "Atstāj konfigurāciju nemainītu un turpina ar iestatījumiem."
 
 #: src/api/python/speechd_config/config.py:596
 msgid ""
 "User configuration already exists, but it seems to be incomplete.\n"
 "Do you want to keep it?"
 msgstr ""
+"Lietotāja konfigurācija jau pastāv, bet šķiet nepilnīga.\n"
+"Vai to paturēt?"
 
 #: src/api/python/speechd_config/config.py:601
 msgid "Keeping configuration intact and aborting."
-msgstr ""
+msgstr "Atstāj konfigurāciju nemainītu un pārtrauc darbu."
 
 #: src/api/python/speechd_config/config.py:617
 #, python-format
 msgid "User configuration created in %s"
-msgstr ""
+msgstr "Lietotāja konfigurācija izveidota %s"
 
 #: src/api/python/speechd_config/config.py:623
 msgid "Configuring user settings for Speech Dispatcher"
-msgstr ""
+msgstr "Konfigurē Speech Dispatcher lietotāja iestatījumus"
 
 #: src/api/python/speechd_config/config.py:626
 msgid "Configuring system settings for Speech Dispatcher"
-msgstr ""
+msgstr "Konfigurē Speech Dispatcher sistēmas iestatījumus"
 
 #: src/api/python/speechd_config/config.py:649
 msgid ""
 "Default speech rate (on the scale of -100..100, 0 is default, 50 is faster, "
 "-50 is slower)"
 msgstr ""
+"Noklusējuma runas ātrums (skalā no -100 līdz 100; 0 ir noklusējums, 50 ir "
+"ātrāk, -50 ir lēnāk)"
 
 #: src/api/python/speechd_config/config.py:653
 msgid ""
 "Default speech pitch (on the scale of -100..100, 0 is default, 50 is higher, "
 "-50 is lower)"
 msgstr ""
+"Noklusējuma balss augstums (skalā no -100 līdz 100; 0 ir noklusējums, 50 ir "
+"augstāk, -50 ir zemāk)"
 
 #: src/api/python/speechd_config/config.py:657
 msgid ""
 "Default speech pitch range (on the scale of -100..100, 0 is default, 50 is "
 "higher, -50 is lower)"
 msgstr ""
+"Noklusējuma balss augstuma diapazons (skalā no -100 līdz 100; 0 ir "
+"noklusējums, 50 ir augstāk, -50 ir zemāk)"
 
 #: src/api/python/speechd_config/config.py:676
 msgid ""
@@ -764,6 +856,9 @@ msgid ""
 "This is usually not necessary, most applications will start Speech "
 "Dispatcher automatically."
 msgstr ""
+"Vai automātiski palaist Speech Dispatcher no ~/.config/autostart ?\n"
+"Parasti tas nav nepieciešams, jo lielākā daļa lietotņu palaiž Speech "
+"Dispatcher automātiski."
 
 #: src/api/python/speechd_config/config.py:685
 #, python-format
@@ -774,95 +869,113 @@ msgid ""
 "manually editing the configuration file above. Especially if you need to\n"
 "use special audio settings, non-standard synthesizer ports etc."
 msgstr ""
+"\n"
+"Konfigurācija ierakstīta %s\n"
+"Pamata konfigurēšana ir pabeigta. Iespējams, to vēl vajadzēs precizēt,\n"
+"pašrocīgi rediģējot augstāk norādīto konfigurācijas datni. Jo īpaši tad, ja "
+"jālieto\n"
+"īpaši audio iestatījumi, nestandarta sintezatoru porti utt."
 
 #: src/api/python/speechd_config/config.py:694
 msgid "Starting Speech Dispatcher in user-mode"
-msgstr ""
+msgstr "Palaiž Speech Dispatcher lietotāja režīmā"
 
 #: src/api/python/speechd_config/config.py:698
 #: src/api/python/speechd_config/config.py:727
 #, python-format
 msgid "Can't start Speech Dispatcher. Exited with status %d"
-msgstr ""
+msgstr "Nevar palaist Speech Dispatcher. Beidza darbu ar statusu %d"
 
 #: src/api/python/speechd_config/config.py:699
 msgid ""
 "Perhaps this is because your Speech Dispatcher is already running.\n"
 "Do you want to kill all running Speech Dispatchers and try again?"
 msgstr ""
+"Iespējams, Speech Dispatcher jau darbojas.\n"
+"Vai nobeigt visus darbojošos Speech Dispatcher procesus un mēģināt vēlreiz?"
 
 #: src/api/python/speechd_config/config.py:707
 msgid "Can't start Speech Dispatcher"
-msgstr ""
+msgstr "Nevar palaist Speech Dispatcher"
 
 #: src/api/python/speechd_config/config.py:717
 msgid "Starting Speech Dispatcher in system-mode"
-msgstr ""
+msgstr "Palaiž Speech Dispatcher sistēmas režīmā"
 
 #: src/api/python/speechd_config/config.py:719
 msgid "Is your system using an /etc/init.d/speech-dispatcher script?"
-msgstr ""
+msgstr "Vai jūsu sistēma lieto skriptu /etc/init.d/speech-dispatcher?"
 
 #: src/api/python/speechd_config/config.py:722
 msgid "Stopping Speech Dispatcher in case any is running already"
-msgstr ""
+msgstr "Aptur Speech Dispatcher, ja kāds jau darbojas"
 
 #: src/api/python/speechd_config/config.py:724
 msgid "Starting Speech Dispatcher via /etc/init.d/speech-dispatcher"
-msgstr ""
+msgstr "Palaiž Speech Dispatcher ar /etc/init.d/speech-dispatcher"
 
 #: src/api/python/speechd_config/config.py:730
 msgid ""
 "Do not know how to start system Speech Dispatcher,\n"
 "you have to start it manually to continue."
 msgstr ""
+"Nav zināms, kā palaist sistēmas Speech Dispatcher;\n"
+"lai turpinātu, tas jāpalaiž pašrocīgi."
 
 #: src/api/python/speechd_config/config.py:732
 msgid "Have you started Speech Dispatcher now?"
-msgstr ""
+msgstr "Vai Speech Dispatcher tagad ir palaists?"
 
 #: src/api/python/speechd_config/config.py:742
 msgid "Do you want to create/setup a 'user' or 'system' configuration?"
 msgstr ""
+"Vai izveidot/iestatīt lietotāja ('user') vai sistēmas ('system') "
+"konfigurāciju?"
 
 #: src/api/python/speechd_config/config.py:753
 msgid "Do you want to start/restart Speech Dispatcher now and run some tests?"
 msgstr ""
+"Vai tagad palaist/pārstartēt Speech Dispatcher un veikt dažas pārbaudes?"
 
 #: src/api/python/speechd_config/config.py:755
 msgid "Your configuration is now done but not tested"
-msgstr ""
+msgstr "Konfigurācija ir pabeigta, bet nav pārbaudīta"
 
 #: src/api/python/speechd_config/config.py:764
 msgid "Your Speech Dispatcher is not running"
-msgstr ""
+msgstr "Speech Dispatcher nedarbojas"
 
 #: src/api/python/speechd_config/config.py:772
 msgid ""
 "Do you want to run debugging now and send a request for help to the "
 "developers?"
 msgstr ""
+"Vai tagad veikt atkļūdošanu un nosūtīt izstrādātājiem palīdzības lūgumu?"
 
 #: src/api/python/speechd_config/config.py:792
 msgid ""
 "\n"
 "Speech Dispatcher configuration tool\n"
 msgstr ""
+"\n"
+"Speech Dispatcher konfigurēšanas rīks\n"
 
 #: src/api/python/speechd_config/config.py:797
 msgid "Do you want to continue with basic settings?"
-msgstr ""
+msgstr "Vai turpināt ar pamata iestatījumiem?"
 
 #: src/api/python/speechd_config/config.py:832
 msgid "Do you want to setup a completely new configuration?"
-msgstr ""
+msgstr "Vai izveidot pilnīgi jaunu konfigurāciju?"
 
 #: src/api/python/speechd_config/config.py:836
 msgid "Do you want to run diagnosis of problems?"
-msgstr ""
+msgstr "Vai veikt problēmu diagnostiku?"
 
 #: src/api/python/speechd_config/config.py:841
 msgid ""
 "Please run this command again and select what you want to do\n"
 "or read the quick help available through '-h' or '--help'."
 msgstr ""
+"Palaidiet šo komandu vēlreiz un izvēlieties, ko vēlaties darīt,\n"
+"vai izlasiet īso palīdzību, kas pieejama ar '-h' vai '--help'."
